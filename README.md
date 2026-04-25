@@ -2,7 +2,7 @@
 
 A clean, modern, and responsive personal portfolio website designed for students and aspiring professionals. This project features a sleek **Pitch Black** theme with smooth scroll-reveal animations.
 
-![Portfolio Preview](portfolio-preview.png)
+
 
 ## 🚀 Features
 
