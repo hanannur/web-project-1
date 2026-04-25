@@ -24,14 +24,6 @@ A clean, modern, and responsive personal portfolio website designed for students
 - `index.html`: Main structure of the website.
 - `style.css`: All styling and theme variables.
 - `script.js`: Interactivity and animation logic.
-- `portfolio-preview.png`: Preview image of the portfolio.
 
-## ✍️ Author
 
-**Hanan Nuru**  
-Student | Aspiring Software Engineer  
-[GitHub Profile](https://github.com/hanannur) | [LinkedIn Profile](https://www.linkedin.com/in/hanan-nuru-114545310/)
 
-## 📄 License
-
-This project is open-source and available for anyone to use and customize!
